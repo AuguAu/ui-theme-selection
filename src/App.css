@@ -1,0 +1,53 @@
+
+.app-light,
+.app-dark {
+  width: 100%; 
+  min-height: 100vh; 
+  
+  display: flex;       
+  flex-direction: column;
+  
+  transition: all 0.3s ease;
+}
+
+.app-light {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.app-dark {
+  background-color: #222222;
+  color: #f0f0f0;
+}
+
+.content-wrapper {
+  width: 100%;      
+  max-width: 800px;  
+  margin: 0 auto;    
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.app-dark button {
+  background-color: #444;
+  color: #fff;
+  border: 1px solid #666;
+  cursor: pointer;
+}
+
+.preview-card {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid;
+  border-radius: 8px;
+}
+
+.app-light .preview-card {
+  background-color: #f9f9f9;
+  border-color: #ddd;
+}
+
+.app-dark .preview-card {
+  background-color: #333;
+  border-color: #555;
+}
